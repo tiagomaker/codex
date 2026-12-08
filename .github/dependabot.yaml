@@ -5,7 +5,7 @@ updates:
   - package-ecosystem: bun
     directory: .github/actions/codex
     schedule:
-      interval: weekly
+      interval: monthly
     cooldown:
       default-days: 7
   - package-ecosystem: cargo
@@ -13,24 +13,24 @@ updates:
       - codex-rs
       - codex-rs/*
     schedule:
-      interval: weekly
+      interval: monthly
     cooldown:
       default-days: 7
   - package-ecosystem: docker
     directory: codex-cli
     schedule:
-      interval: weekly
+      interval: monthly
     cooldown:
       default-days: 7
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      interval: weekly
+      interval: monthly
     cooldown:
       default-days: 7
   - package-ecosystem: rust-toolchain
     directory: codex-rs
     schedule:
-      interval: weekly
+      interval: monthly
     cooldown:
       default-days: 7
